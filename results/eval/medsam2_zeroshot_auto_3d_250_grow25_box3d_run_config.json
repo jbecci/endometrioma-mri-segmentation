@@ -1,0 +1,12 @@
+{
+  "checkpoint": "checkpoints/MedSAM2_latest.pt",
+  "config": "configs/sam2.1_hiera_t512.yaml",
+  "image_size": 512,
+  "box_margin_px": 5,
+  "min_lesion_ml": 0.1,
+  "prompt": "3D box (key-slice box + lesion slice range)",
+  "boxes_from": "runs/nnunet_3d_250/pred",
+  "box_grow": 1.25,
+  "intensity": "0.5-99.5 percentile -> 0-255",
+  "torch": "2.14.1+cu130"
+}

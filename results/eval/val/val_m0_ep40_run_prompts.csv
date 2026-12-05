@@ -1,0 +1,7 @@
+case,subject_key,n_prompts,skipped_tiny_components,seconds
+ENDO_006,D1_MHS/D1-010,1,1,1.7
+ENDO_012,D1_MHS/D1-020,3,5,0.3
+ENDO_013,D1_MHS/D1-021,2,0,0.8
+ENDO_022,D1_MHS/D1-038,1,0,1.4
+ENDO_028,D1_MHS/D1-050,1,0,1.4
+ENDO_066,D2_TCPW/D2-054,1,0,0.4

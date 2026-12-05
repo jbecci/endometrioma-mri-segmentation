@@ -1,0 +1,24 @@
+{
+  "name": "sam2_vanilla_allpos_ref_box3d_trainpool",
+  "pred": "runs/sam2_vanilla_allpos_ref_box3d/pred",
+  "n_positive": 31,
+  "n_negative": 0,
+  "dice_mean_all": 0.8000192843440225,
+  "dice_ci95_all": [
+    0.7411862789046507,
+    0.8497664017369752
+  ],
+  "dice_median_all": 0.8638530785074798,
+  "dice_mean_excl_D1-007": 0.8000192843440225,
+  "dice_ci95_excl_D1-007": [
+    0.7411862789046507,
+    0.8497664017369752
+  ],
+  "dice_median_excl_D1-007": 0.8638530785074798,
+  "hd95_median_mm_detected": 4.636809247747852,
+  "empty_predictions": 0,
+  "lesions_no_overlap": 0,
+  "lesions_found_dice50": 29,
+  "negatives_with_fp": null,
+  "fp_ml_median": null
+}

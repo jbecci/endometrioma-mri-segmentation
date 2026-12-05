@@ -1,0 +1,12 @@
+{
+  "checkpoint": "~/ext/sam2_vanilla/sam2.1_hiera_tiny.pt",
+  "config": "configs/sam2.1_hiera_t1024_vanilla.yaml",
+  "image_size": 1024,
+  "box_margin_px": 5,
+  "min_lesion_ml": 0.1,
+  "prompt": "2D box on key slice, propagated to the volume edges",
+  "boxes_from": "reference",
+  "box_grow": 1.0,
+  "intensity": "0.5-99.5 percentile -> 0-255",
+  "torch": "2.14.1+cu130"
+}

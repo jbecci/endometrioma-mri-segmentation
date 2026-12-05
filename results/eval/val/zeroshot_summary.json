@@ -1,0 +1,22 @@
+{
+  "name": "zeroshot",
+  "pred": "~/medsam2_ft/val/pred/zeroshot",
+  "n_positive": 6,
+  "n_negative": 0,
+  "dice_mean_all": 0.7736412610451913,
+  "dice_ci95_all": [
+    0.5954382154164596,
+    0.8896192304496252
+  ],
+  "dice_median_all": 0.8518047860561999,
+  "dice_mean_excl_D1-007": 0.7736412610451913,
+  "dice_ci95_excl_D1-007": [
+    0.5954382154164596,
+    0.8896192304496252
+  ],
+  "dice_median_excl_D1-007": 0.8518047860561999,
+  "hd95_median_mm_detected": 5.8054836153306955,
+  "missed_lesions": 0,
+  "negatives_with_fp": null,
+  "fp_ml_median": null
+}

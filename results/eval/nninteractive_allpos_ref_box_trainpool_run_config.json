@@ -1,0 +1,11 @@
+{
+  "model": "nnInteractive_v1.0",
+  "license": "CC BY-NC-SA 4.0",
+  "nninteractive": "2.7.1",
+  "box_margin_px": 5,
+  "min_lesion_ml": 0.1,
+  "prompt": "2D box on key slice (bbox2d), no slice range",
+  "boxes_from": "reference",
+  "intensity": "raw (nnInteractive normalises internally)",
+  "torch": "2.14.1+cu130"
+}

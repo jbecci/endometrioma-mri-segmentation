@@ -1,0 +1,42 @@
+group,model,run,lesions,dice_mean,ci_lo,ci_hi,dice_median,found,no_overlap,empty,hd95_median_found_mm,negatives,negatives_with_fp,fp_ml_total,pred_ml_no_overlap
+box given,"MedSAM2 zero-shot, 2D box",medsam2_zeroshot_box,12,0.7254,0.5757,0.8591,0.8514,10,0,0,6.9640,0,,,0.0000
+box given,"MedSAM2 zero-shot, 3D box",medsam2_zeroshot_box3d,12,0.8547,0.7726,0.9209,0.9227,12,0,0,2.7808,0,,,0.0000
+box given,"MedSAM2 fine-tuned, 2D box",medsam2_ft_dec_all_m4_ep10_ref_box,12,0.7800,0.6939,0.8591,0.8197,11,0,0,7.5439,0,,,0.0000
+box given,"MedSAM2 fine-tuned, 3D box",medsam2_ft_dec_all_m4_ep10_ref_box3d,12,0.8476,0.7690,0.9143,0.9177,12,0,0,3.5796,0,,,0.0000
+automatic,nnU-Net,nnunet_3d_250,12,0.5807,0.3601,0.7883,0.8758,7,2,0,3.0000,6,0.0000,0.0000,22.9699
+automatic,nnU-Net boxes -> MedSAM2 zero-shot,medsam2_auto_nnunet_box3d,12,0.5990,0.3746,0.8098,0.8873,7,2,0,3.0000,6,0.0000,0.0000,43.7564
+automatic,nnU-Net boxes -> MedSAM2 fine-tuned,medsam2_ft_dec_all_m4_ep10_auto_box3d,12,0.5936,0.3698,0.8080,0.8550,7,2,0,2.5000,6,0.0000,0.0000,54.8338
+matched input,nnU-Net kept inside the 2D box,nnunet_3d_250_inbox2d,12,0.6034,0.3902,0.8043,0.8660,8,2,1,3.1956,0,,,22.7156
+matched input,nnU-Net kept inside the 3D box,nnunet_3d_250_inbox3d,12,0.6044,0.3907,0.8056,0.8660,8,2,2,2.9456,0,,,0.0000
+matched input,"Vanilla SAM2 zero-shot, 2D box",sam2_vanilla_ref_box,12,0.7184,0.5670,0.8349,0.8068,11,0,0,22.7321,0,,,0.0000
+matched input,"Vanilla SAM2 zero-shot, 3D box",sam2_vanilla_ref_box3d,12,0.8471,0.7801,0.9050,0.9113,12,0,0,3.9526,0,,,0.0000
+matched input,nnU-Net boxes +25% -> MedSAM2 zero-shot,medsam2_zeroshot_auto_3d_250_grow25_box3d,12,0.4373,0.2520,0.6244,0.3260,5,2,0,5.6569,6,0.0000,0.0000,53.1254
+matched input,nnU-Net boxes +25% -> MedSAM2 fine-tuned,medsam2_ft_dec_all_m4_ep10_auto_3d_250_grow25_box3d,12,0.5306,0.3303,0.7188,0.6478,7,2,0,3.8079,6,0.0000,0.0000,69.5108
+matched input,"MedSAM2 zero-shot, whole-image box",medsam2_zeroshot_wholeimage,12,0.0000,0.0000,0.0000,0.0000,0,12,0,,6,5.0000,1150.5679,2105.2161
+matched input,"MedSAM2 fine-tuned, whole-image box",medsam2_ft_dec_all_m4_ep10_wholeimage,12,0.0665,0.0203,0.1270,0.0364,0,0,0,,6,6.0000,7649.4336,0.0000
+1000 epochs,"nnU-Net, 1000 epochs",nnunet_3d_1000,12,0.5865,0.3619,0.7993,0.8170,8,3,3,3.8463,6,1.0000,1.1812,0.0000
+1000 epochs,nnU-Net (1000) boxes -> MedSAM2 zero-shot,medsam2_zeroshot_auto_3d_1000_box3d,12,0.6165,0.3866,0.8304,0.8837,8,3,3,3.5000,6,1.0000,1.9534,0.0000
+1000 epochs,nnU-Net (1000) boxes -> MedSAM2 fine-tuned,medsam2_ft_dec_all_m4_ep10_auto_3d_1000_box3d,12,0.6112,0.3813,0.8237,0.8916,8,3,3,2.5248,6,1.0000,1.1400,0.0000
+1000 epochs,nnU-Net (1000) kept inside the 2D box,nnunet_3d_1000_inbox2d,12,0.5841,0.3615,0.7960,0.8025,8,3,3,3.8463,0,,,0.0000
+1000 epochs,nnU-Net (1000) kept inside the 3D box,nnunet_3d_1000_inbox3d,12,0.5863,0.3624,0.7992,0.8026,8,3,3,3.4296,0,,,0.0000
+1000 epochs,nnU-Net (1000) boxes +25% -> MedSAM2 zero-shot,medsam2_zeroshot_auto_3d_1000_grow25_box3d,12,0.4962,0.2946,0.6906,0.5125,6,3,3,5.9155,6,1.0000,4.6084,0.0000
+1000 epochs,nnU-Net (1000) boxes +25% -> MedSAM2 fine-tuned,medsam2_ft_dec_all_m4_ep10_auto_3d_1000_grow25_box3d,12,0.5811,0.3670,0.7788,0.7626,8,3,3,4.9877,6,1.0000,1.4224,0.0000
+threshold,"nnU-Net, p > 0.3",nnunet_3d_250_t30,12,0.5882,0.3696,0.7950,0.8785,7,2,0,3.0000,6,0.0000,0.0000,27.3326
+threshold,"nnU-Net, p > 0.1",nnunet_3d_250_t10,12,0.5953,0.3790,0.7996,0.8675,7,2,0,3.0000,6,0.0000,0.0000,33.5160
+threshold,"nnU-Net, p > 0.05",nnunet_3d_250_t05,12,0.5997,0.3851,0.8023,0.8607,7,2,0,3.0000,6,0.0000,0.0000,36.8225
+threshold,p > 0.3 -> MedSAM2 zero-shot,medsam2_zeroshot_auto_t30_box3d,12,0.6023,0.3773,0.8129,0.8887,7,2,0,3.0000,6,0.0000,0.0000,52.2035
+threshold,p > 0.1 -> MedSAM2 zero-shot,medsam2_zeroshot_auto_t10_box3d,12,0.6122,0.3888,0.8231,0.8868,8,2,0,3.0207,6,0.0000,0.0000,62.3812
+threshold,p > 0.05 -> MedSAM2 zero-shot,medsam2_zeroshot_auto_t05_box3d,12,0.6161,0.3962,0.8207,0.8723,8,2,0,3.0811,6,0.0000,0.0000,68.3710
+threshold,p > 0.05 -> MedSAM2 fine-tuned,medsam2_ft_dec_all_m4_ep10_auto_t05_box3d,12,0.6094,0.3885,0.8198,0.8529,8,2,0,2.7500,6,0.0000,0.0000,92.0551
+T2 cases,"nnU-Net, T1FS (all 31 lesions)",nnunet_3d_250_on_t2cases,10,0.5198,0.2732,0.7628,0.5662,5,2,0,2.0000,5,0.0000,0.0000,22.9699
+T2 cases,"nnU-Net, T1FS control",nnunet_3d_250_t2cases,10,0.4961,0.2405,0.7504,0.5463,5,3,2,2.2913,5,0.0000,0.0000,0.2104
+T2 cases,"nnU-Net, T1FS + T2",nnunet_3d_250_t1t2,10,0.5244,0.2804,0.7655,0.6107,5,2,0,2.0616,5,2.0000,1.5311,4.1264
+training pool,"MedSAM2 zero-shot, 2D box",medsam2_zeroshot_allpos_ref_box_trainpool,31,0.7195,0.6180,0.8057,0.8179,27,0,0,5.0000,0,,,0.0000
+training pool,"MedSAM2 zero-shot, 3D box",medsam2_zeroshot_allpos_ref_box3d_trainpool,31,0.8029,0.7389,0.8583,0.8671,28,0,0,3.8864,0,,,0.0000
+training pool,"Vanilla SAM2 zero-shot, 2D box",sam2_vanilla_allpos_ref_box_trainpool,31,0.5562,0.4431,0.6668,0.5991,17,0,0,4.6368,0,,,0.0000
+training pool,"Vanilla SAM2 zero-shot, 3D box",sam2_vanilla_allpos_ref_box3d_trainpool,31,0.8000,0.7412,0.8498,0.8639,29,0,0,4.5398,0,,,0.0000
+matched input,"Vanilla SAM2 at 512 px, 2D box",sam2_vanilla512_ref_box,12,0.4088,0.2614,0.5621,0.3637,3,0,0,11.8849,0,,,0.0000
+matched input,"Vanilla SAM2 at 512 px, 3D box",sam2_vanilla512_ref_box3d,12,0.7919,0.6568,0.8955,0.8896,11,0,0,4.1231,0,,,0.0000
+automatic,"nnU-Net, 5-fold ensemble",nnunet_3d_250_ens5,12,0.5744,0.3487,0.7892,0.7812,7,3,2,2.6926,6,0.0000,0.0000,1.6785
+box given,"nnInteractive zero-shot, 2D box",nninteractive_ref_box,12,0.8371,0.7619,0.9041,0.8998,12,0,0,4.2510,0,,,0.0000
+training pool,"nnInteractive zero-shot, 2D box",nninteractive_allpos_ref_box_trainpool,31,0.7417,0.6645,0.8080,0.8570,28,0,0,5.6578,0,,,0.0000

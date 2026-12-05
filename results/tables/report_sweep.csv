@@ -1,0 +1,9 @@
+model,lesions_trained,seeds,dice_mean,dice_min_seed,dice_max_seed,found_mean,no_overlap_mean
+"MedSAM2 fine-tuned, 2D box",5,3,0.7316,0.6211,0.8044,11.0000,0.0000
+"MedSAM2 fine-tuned, 2D box",10,3,0.7803,0.6886,0.8285,11.3333,0.0000
+"MedSAM2 fine-tuned, 2D box",20,3,0.7933,0.7854,0.8045,11.0000,0.0000
+"MedSAM2 fine-tuned, 3D box",5,3,0.8447,0.8305,0.8623,12.0000,0.0000
+"MedSAM2 fine-tuned, 3D box",10,3,0.8561,0.8524,0.8612,12.0000,0.0000
+"MedSAM2 fine-tuned, 3D box",20,3,0.8613,0.8597,0.8636,12.0000,0.0000
+"nnU-Net, all 54 no-lesion scans",5,3,0.1151,0.0000,0.3454,1.6667,9.3333
+"nnU-Net, n no-lesion scans",5,3,0.3268,0.2494,0.4666,4.0000,5.3333

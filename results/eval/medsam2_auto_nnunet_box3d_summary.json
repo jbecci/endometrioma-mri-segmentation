@@ -1,0 +1,22 @@
+{
+  "name": "medsam2_auto_nnunet_box3d",
+  "pred": "runs/medsam2_auto_nnunet_box3d/pred",
+  "n_positive": 12,
+  "n_negative": 6,
+  "dice_mean_all": 0.5989813677065193,
+  "dice_ci95_all": [
+    0.37459464862964514,
+    0.8098334351638317
+  ],
+  "dice_median_all": 0.8873226713124467,
+  "dice_mean_excl_D1-007": 0.6534342193162028,
+  "dice_ci95_excl_D1-007": [
+    0.4316636563352826,
+    0.8545495351273195
+  ],
+  "dice_median_excl_D1-007": 0.899279834967327,
+  "hd95_median_mm_detected": 3.8633899368519478,
+  "missed_lesions": 0,
+  "negatives_with_fp": 0,
+  "fp_ml_median": 0.0
+}

@@ -1,0 +1,22 @@
+{
+  "name": "medsam2_ft_dec_n10_s1_m4_ep10_ref_box3d",
+  "pred": "runs/medsam2_ft_dec_n10_s1_m4_ep10_ref_box3d/pred",
+  "n_positive": 12,
+  "n_negative": 0,
+  "dice_mean_all": 0.8612298414868914,
+  "dice_ci95_all": [
+    0.8055539607532207,
+    0.907634344696667
+  ],
+  "dice_median_all": 0.9078704460195548,
+  "dice_mean_excl_D1-007": 0.8565645438632168,
+  "dice_ci95_excl_D1-007": [
+    0.7956565175407825,
+    0.9064462193835048
+  ],
+  "dice_median_excl_D1-007": 0.9031927766917993,
+  "hd95_median_mm_detected": 3.249999999999999,
+  "missed_lesions": 0,
+  "negatives_with_fp": null,
+  "fp_ml_median": null
+}

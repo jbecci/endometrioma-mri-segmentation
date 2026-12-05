@@ -1,0 +1,22 @@
+{
+  "name": "val_m4_ep30",
+  "pred": "~/medsam2_ft/val/pred/val_m4_ep30",
+  "n_positive": 6,
+  "n_negative": 0,
+  "dice_mean_all": 0.7800649513109491,
+  "dice_ci95_all": [
+    0.6349243347608299,
+    0.8959040289875525
+  ],
+  "dice_median_all": 0.8651819296473853,
+  "dice_mean_excl_D1-007": 0.7800649513109491,
+  "dice_ci95_excl_D1-007": [
+    0.6349243347608299,
+    0.8959040289875525
+  ],
+  "dice_median_excl_D1-007": 0.8651819296473853,
+  "hd95_median_mm_detected": 4.658020561396049,
+  "missed_lesions": 0,
+  "negatives_with_fp": null,
+  "fp_ml_median": null
+}

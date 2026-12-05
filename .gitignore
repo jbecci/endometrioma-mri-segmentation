@@ -1,0 +1,11 @@
+UT-EndoMRI/
+UT-EndoMRI.zip
+derived/
+runs/
+*.nii
+*.nii.gz
+*.npz
+.venv/
+__pycache__/
+*.pyc
+.DS_Store

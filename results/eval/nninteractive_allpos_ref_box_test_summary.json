@@ -1,0 +1,24 @@
+{
+  "name": "nninteractive_allpos_ref_box_test",
+  "pred": "runs/nninteractive_allpos_ref_box/pred",
+  "n_positive": 12,
+  "n_negative": 0,
+  "dice_mean_all": 0.8371824535984617,
+  "dice_ci95_all": [
+    0.7619978143606084,
+    0.9041987396631616
+  ],
+  "dice_median_all": 0.8997590204273398,
+  "dice_mean_excl_D1-007": 0.8271421088143233,
+  "dice_ci95_excl_D1-007": [
+    0.7495386826226101,
+    0.8985430594223984
+  ],
+  "dice_median_excl_D1-007": 0.8699666303413452,
+  "hd95_median_mm_detected": 4.250958979281395,
+  "empty_predictions": 0,
+  "lesions_no_overlap": 0,
+  "lesions_found_dice50": 12,
+  "negatives_with_fp": null,
+  "fp_ml_median": null
+}

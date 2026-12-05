@@ -1,0 +1,11 @@
+{
+  "checkpoint": "~/medsam2_ft/ft_dec_all_m4_ep10/train/checkpoints/checkpoint.pt",
+  "config": "configs/sam2.1_hiera_t512.yaml",
+  "image_size": 512,
+  "box_margin_px": 5,
+  "min_lesion_ml": 0.1,
+  "prompt": "2D box on key slice, propagated to the volume edges",
+  "boxes_from": "reference",
+  "intensity": "0.5-99.5 percentile -> 0-255",
+  "torch": "2.14.1+cu130"
+}

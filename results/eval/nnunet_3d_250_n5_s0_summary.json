@@ -1,0 +1,22 @@
+{
+  "name": "nnunet_3d_250_n5_s0",
+  "pred": "runs/nnunet_3d_250_n5_s0/pred",
+  "n_positive": 12,
+  "n_negative": 6,
+  "dice_mean_all": 0.3454120049875726,
+  "dice_ci95_all": [
+    0.15004107171329598,
+    0.5564894665680742
+  ],
+  "dice_median_all": 0.18747957272419424,
+  "dice_mean_excl_D1-007": 0.37681309635007915,
+  "dice_ci95_excl_D1-007": [
+    0.1714846990197457,
+    0.5945639783143264
+  ],
+  "dice_median_excl_D1-007": 0.22066332397994387,
+  "hd95_median_mm_detected": 25.64646459485882,
+  "missed_lesions": 2,
+  "negatives_with_fp": 1,
+  "fp_ml_median": 0.0
+}

@@ -1,0 +1,22 @@
+{
+  "name": "medsam2_zeroshot_auto_t05_box3d",
+  "pred": "runs/medsam2_zeroshot_auto_t05_box3d/pred",
+  "n_positive": 12,
+  "n_negative": 6,
+  "dice_mean_all": 0.6160813783347829,
+  "dice_ci95_all": [
+    0.3962193966162477,
+    0.820707840830736
+  ],
+  "dice_median_all": 0.8722736315836382,
+  "dice_mean_excl_D1-007": 0.6720887763652178,
+  "dice_ci95_excl_D1-007": [
+    0.45875980587831766,
+    0.8555719899845543
+  ],
+  "dice_median_excl_D1-007": 0.8766451166012468,
+  "hd95_median_mm_detected": 4.567553393229617,
+  "missed_lesions": 0,
+  "negatives_with_fp": 0,
+  "fp_ml_median": 0.0
+}
